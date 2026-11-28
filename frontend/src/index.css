@@ -1,0 +1,138 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: #333333;
+    background-color: #FFF8EA;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    color: #111111;
+  }
+}
+
+/* Lenis Recommended Smooth Scroll CSS */
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
+
+/* Custom luxury scrollbar matching warm cream and gold aesthetic */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FFF8EA;
+}
+::-webkit-scrollbar-thumb {
+  background: #C5A46D;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9E7D47;
+}
+
+/* Smooth Image fade-in */
+img {
+  transition: opacity 0.3s ease-in-out;
+}
+
+/* Luxury Smooth Page Transition Animation */
+@keyframes luxuryPageEnter {
+  0% {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-luxury-page-enter {
+  animation: luxuryPageEnter 450ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  will-change: transform, opacity;
+}
+
+/* Spector-Inspired Global Ambient Rotating Silk-Gold Aura */
+@keyframes ambientSwirl1 {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+  33% {
+    transform: translate3d(60px, 45px, 0) rotate(120deg) scale(1.08);
+  }
+  66% {
+    transform: translate3d(-35px, 60px, 0) rotate(240deg) scale(0.95);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) rotate(360deg) scale(1);
+  }
+}
+
+@keyframes ambientSwirl2 {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(0.96);
+  }
+  33% {
+    transform: translate3d(-50px, -55px, 0) rotate(-120deg) scale(1.06);
+  }
+  66% {
+    transform: translate3d(40px, -30px, 0) rotate(-240deg) scale(0.98);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) rotate(-360deg) scale(0.96);
+  }
+}
+
+@keyframes ambientSwirl3 {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+  50% {
+    transform: translate3d(45px, -45px, 0) rotate(180deg) scale(1.1);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) rotate(360deg) scale(1);
+  }
+}
+
+.animate-ambient-swirl-1 {
+  animation: ambientSwirl1 22s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.animate-ambient-swirl-2 {
+  animation: ambientSwirl2 26s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.animate-ambient-swirl-3 {
+  animation: ambientSwirl3 20s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
